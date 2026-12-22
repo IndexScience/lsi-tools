@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="402" height="262" viewBox="0 0 402 262" role="img" aria-labelledby="title">
+  <title id="title">Fruit fly larvae · Szuperak et al. · eLife, 2018 · 10.7554/eLife.33220</title>
+  <style>
+    @media (prefers-color-scheme: dark) {
+      .card { fill: #171f26; stroke: #37454e }
+      .rule { stroke: #37454e }
+      .study, .excerpt { fill: #edf3f1 }
+      .source { fill: #b6c6ce }
+      .marker { fill: #1c5344 }
+      .doi { fill: #81d7bc }
+      .arrow { stroke: #81d7bc }
+    }
+  </style>
+  <defs>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-opacity=".09"/>
+    </filter>
+  </defs>
+  <rect class="card" x="7" y="6" width="388" height="245" rx="13" fill="#fefefd" stroke="#d7dcd7" filter="url(#shadow)"/>
+  <g transform="translate(25 17) scale(.53)" stroke-linecap="round" stroke-linejoin="round">
+    <defs>
+      <linearGradient id="flesh" x2="0" y2="1">
+        <stop stop-color="#e9ce93"/><stop offset=".22" stop-color="#fff9dc"/>
+        <stop offset=".48" stop-color="#fff4c8"/><stop offset=".78" stop-color="#eed49e"/>
+        <stop offset="1" stop-color="#c6a36b"/>
+      </linearGradient>
+      <g id="segment">
+        <path d="M-10-22C-2-27 5-26 11-21 16-9 15 9 11 19Q3 26-8 21C-13 9-13-8-10-22Z" fill="url(#flesh)" stroke="#a48852" stroke-width="1.4"/>
+        <path d="M-7-19Q-1-22 7-20M-8 13Q-3 17 7 15" fill="none" stroke="#fffbe8" stroke-width="2"/>
+        <path d="M-8-8Q0-5 10-8M-9-2Q0 1 10-3" fill="none" stroke="#ba8235" opacity=".44" stroke-width="2.4"/>
+        <path d="M-9 6 9 4M-6 10 8 8" fill="none" stroke="#b6905c" stroke-width="1.2" stroke-dasharray="1 3"/>
+        <circle cy="-13" r="1.6" fill="#9f6d3a"/>
+        <path d="M-3 22l-4 3m8-3-3 3m8-4-2 3" stroke="#876332" fill="none"/>
+      </g>
+    </defs>
+    <ellipse cx="98" cy="115" rx="85" ry="5" fill="#95835e" opacity=".13"/>
+    <path d="m171 74 22-5m-21 10 23-3" stroke="#735736" stroke-width="4"/>
+    <path d="M162 70c6-6 15-8 20-4 7 4 10 19 3 27l-10 7-10 1Z" fill="url(#flesh)" stroke="#836236" stroke-width="1.6"/>
+    <use xlink:href="#segment" transform="translate(165 88) rotate(-10) scale(.87 .88)"/>
+    <use xlink:href="#segment" transform="translate(150 89) rotate(2) scale(.96 .98)"/>
+    <use xlink:href="#segment" transform="translate(134 87) rotate(10)"/>
+    <use xlink:href="#segment" transform="translate(118 83) rotate(16) scale(.96 1.03)"/>
+    <use xlink:href="#segment" transform="translate(102 77) rotate(24) scale(.99 1.04)"/>
+    <use xlink:href="#segment" transform="translate(86 70) rotate(24) scale(1.04 1.02)"/>
+    <use xlink:href="#segment" transform="translate(70 64) rotate(16) scale(.98 .98)"/>
+    <use xlink:href="#segment" transform="translate(55 62) rotate(4) scale(.88 .92)"/>
+    <use xlink:href="#segment" transform="translate(41 63) rotate(-9) scale(.84 .84)"/>
+    <use xlink:href="#segment" transform="translate(29 67) rotate(-16) scale(.72 .72)"/>
+    <path d="M24 57Q7 58 5 78C5 90 17 90 30 78Q28 65 24 57Z" fill="url(#flesh)" stroke="#907344" stroke-width="1.5"/>
+    <path d="M29 69Q14 70 8 82Q4 86 3 78Q0 89 11 85L19 77 32 74 21 73Z" fill="#5e4324"/>
+    <circle cx="10" cy="68" r="2" fill="#a3692c"/>
+  </g>
+  <g font-family="Arial,Helvetica,sans-serif">
+    <text class="study" x="155" y="49" font-size="21" font-weight="bold" fill="#1e2b24">Fruit fly larvae</text>
+    <text class="source" x="155" y="74" font-size="14.5" fill="#535f58">Szuperak et al. · eLife, 2018</text>
+    <path class="rule" stroke="#e2e6e2" d="M29 99H373"/>
+    <text class="doi" x="32" y="227" font-size="14" fill="#176752">10.7554/eLife.33220</text>
+    <path class="arrow" d="M357 226l10-10m-9 0h9v9" stroke="#176752" fill="none" stroke-linecap="round" stroke-width="1.7" stroke-linejoin="round"/>
+  </g>
+  <rect class="marker" x="136" y="116" width="33" height="25" rx="4" fill="#d7f2e3"/>
+  <text class="excerpt" font-family="'Times New Roman','Liberation Serif',serif" font-size="20" fill="#212a26">
+    <tspan x="31" y="135" textLength="104" lengthAdjust="spacingAndGlyphs">“We identify </tspan><tspan x="141" font-weight="bold">6 s </tspan><tspan x="173">as the minimum</tspan>
+    <tspan x="31" y="162">period of behavioral quiescence</tspan>
+    <tspan x="31" y="189">considered sleep.”</tspan>
+  </text>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="140" height="32" viewBox="0 0 140 32">
+  <rect x=".5" y=".5" width="139" height="31" rx="15.5" fill="#fff2eb" stroke="#f2c8b7"/>
+  <g transform="translate(11 7)" fill="none" stroke="#8f4025" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="7.6" cy="7.6" r="5.7"/><path d="m12 12 4.2 4.2"/>
+  </g>
+  <text x="35" y="21" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="bold" fill="#8f4025">Offline search</text>
+</svg>

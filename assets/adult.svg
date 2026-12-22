@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="402" height="262" viewBox="0 0 402 262" role="img" aria-labelledby="title">
+  <title id="title">Adult fruit flies · Murphy et al. · eLife, 2016 · 10.7554/eLife.19334</title>
+  <style>
+    @media (prefers-color-scheme: dark) {
+      .card { fill: #171f26; stroke: #37454e }
+      .rule { stroke: #37454e }
+      .study, .excerpt { fill: #edf3f1 }
+      .source { fill: #b6c6ce }
+      .marker { fill: #1c5344 }
+      .doi { fill: #81d7bc }
+      .arrow { stroke: #81d7bc }
+      .legs { stroke: #d7b886 }
+    }
+  </style>
+  <defs>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-opacity=".09"/>
+    </filter>
+  </defs>
+  <rect class="card" x="7" y="6" width="388" height="245" rx="13" fill="#fefefd" stroke="#d7dcd7" filter="url(#shadow)"/>
+  <g transform="translate(25 21) scale(.51)" stroke-linejoin="round" stroke-linecap="round">
+      <defs>
+        <linearGradient id="body" x2=".25" y2="1">
+          <stop stop-color="#976128"/><stop offset=".42" stop-color="#f2b659"/><stop offset="1" stop-color="#cc8c3b"/>
+        </linearGradient>
+        <radialGradient id="eye" cx=".32" cy=".3" r=".72">
+          <stop stop-color="#ff945e"/><stop offset=".55" stop-color="#d64822"/><stop offset="1" stop-color="#95371d"/>
+        </radialGradient>
+        <pattern id="facets" width="3" height="3" patternUnits="userSpaceOnUse">
+          <circle cx="1.5" cy="1.5" r=".65" fill="#862910" opacity=".6"/>
+        </pattern>
+        <g id="wing" stroke="#657369" stroke-width="1.3">
+          <path d="M70 71C86 51 132 17 169 13 202 9 202 24 182 38 161 54 100 67 70 71Z" fill="#e1efe9" fill-opacity=".8"/>
+          <path d="M71 70Q141 17 188 16M72 70Q117 42 193 22M79 68Q123 52 185 36M116 37l2 5M141 39l9 7M85 60l7 2" fill="none"/>
+        </g>
+      </defs>
+      <ellipse cx="83" cy="129" rx="78" ry="3" fill="#6c8465" opacity=".1"/>
+      <use xlink:href="#wing" transform="rotate(-13 70 71)" opacity=".74"/>
+      <g class="legs" fill="none" stroke="#51432b" stroke-width="2.4">
+        <path d="M53 83 28 102 21 125 9 129M69 82 92 107 129 118 136 127M63 87 48 101 58 126 71 129"/>
+      </g>
+      <path d="M78 72C98 58 150 75 161 100 149 117 103 119 79 91Z" stroke="#54381c" stroke-width="1.6" fill="url(#body)"/>
+      <path d="M94 69q10 11-3 32l5 3q13-16 6-34ZM110 71q11 15-4 39l7 2q12-18 4-39ZM126 75q11 13-4 38l9-1q10-14 2-34ZM141 82q9 13-2 29 17-4 22-11-8-12-20-18Z" fill="#483926"/>
+      <ellipse cx="64" cy="72" rx="30" ry="23" transform="rotate(19 64 72)" fill="url(#body)" stroke="#694420" stroke-width="2"/>
+      <path d="M40 58Q56 37 88 65 64 51 40 58ZM40 66q23-11 35 4-17-11-35-4Z" fill="#86552b"/>
+      <path d="M43 62Q27 46 15 66 9 77 15 84l8 6 8-1q16 1 17-15Z" fill="#f4b451" stroke="#784721" stroke-width="1.6"/>
+      <ellipse cx="31" cy="71" rx="13.7" ry="15" fill="url(#eye)" stroke="#8c3217" stroke-width="1.4"/>
+      <ellipse cx="31" cy="71" rx="13" ry="14" fill="url(#facets)"/>
+      <path fill="none" stroke="#483926" stroke-width="1.6" d="M18 63 3 50m10 9-1-8m4 16L2 63m16 21-5 10m13-37-6-9m15 10-1-11m5 11 4-8m7 3-1-10m8 8 1-12m6 13 5-11m5 16 5-13m-1 15 10-8m58 38 10-1m-5 5 11 3m-38 13 9 8m-17-9 5 10"/>
+      <g class="legs" fill="none" stroke="#4a3925">
+        <path stroke-width="3.3" d="M48 86 30 108 36 127 22 129M61 87 77 104 89 127 102 129M78 84 111 102 145 111 158 127 171 128"/>
+        <path stroke-width="1.1" d="m34 102-5 1m4 16 4 3m34-23 6 1m7 17 6 4m12-23 1 5m9-1 3 6m8-3 4 6m16 0 6 1"/>
+      </g>
+      <use xlink:href="#wing"/>
+      <circle cx="77" cy="70" r="4" fill="#80532b"/>
+    </g>
+  <g font-family="Arial,Helvetica,sans-serif">
+    <text class="study" x="155" y="49" font-size="21" font-weight="bold" fill="#1e2b24">Adult fruit flies</text>
+    <text class="source" x="155" y="74" font-size="14.5" fill="#535f58">Murphy et al. · eLife, 2016</text>
+    <path class="rule" stroke="#e2e6e2" d="M29 99H373"/>
+    <text class="doi" x="32" y="227" font-size="14" fill="#176752">10.7554/eLife.19334</text>
+    <path class="arrow" d="M357 226l10-10m-9 0h9v9" stroke="#176752" fill="none" stroke-linecap="round" stroke-width="1.7" stroke-linejoin="round"/>
+  </g>
+  <rect class="marker" x="194" y="170" width="67" height="25" rx="4" fill="#d7f2e3"/>
+  <text class="excerpt" font-family="'Times New Roman','Liberation Serif',serif" font-size="20" fill="#212a26">
+    <tspan x="31" y="135">“Using this standard, we extracted</tspan>
+    <tspan x="31" y="162">sleep parameters by defining sleep as</tspan>
+    <tspan x="31" y="189" textLength="164" lengthAdjust="spacingAndGlyphs">periods of inactivity </tspan><tspan x="198" font-weight="bold">&gt;5 min</tspan>.”
+  </text>
+</svg>
