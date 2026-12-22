@@ -1,6 +1,6 @@
 # Install and configure the LSI reader
 
-For Homebrew and a first search, see the [quick start](README.md#install-the-reader).
+For Homebrew, a GitHub source install, and a first search, see the [quick start](README.md#install-the-reader).
 For a full index, ask the data provider for a modular bundle or approved mirror
 and the SHA-256 of its `release.json`. Access to manuscripts and image packs
 is separate from the reader.
@@ -121,14 +121,20 @@ all installed core and image files, which can take a long time.
 
 ## Build from source
 
-With Git, Rust/Cargo (tested with 1.93 and 1.96), a C/C++ toolchain and CMake,
-install directly:
+With Git, [Rust and Cargo](https://rustup.rs/) (tested with 1.93 and 1.96),
+a C/C++ toolchain and CMake, install the tagged release directly from GitHub.
+No Homebrew or manual clone is needed.
 
 ```sh
 cargo install --locked --git https://github.com/IndexScience/lsi-tools --tag v0.1.0 lsi-tools
+lsi --version
 ```
 
-Or clone the source to run the tests first:
+Cargo installs `lsi` in `~/.cargo/bin` by default. If your shell can't find it,
+add that directory to your `PATH`. To try the [agent prompt](README.md#try-it-with-your-ai-agent),
+[download and unpack the demo](examples/sleep/README.md#try-it) first.
+
+To build the current development version and run its tests instead:
 
 ```sh
 git clone https://github.com/IndexScience/lsi-tools.git

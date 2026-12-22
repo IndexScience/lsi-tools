@@ -28,19 +28,31 @@
 
 ## Install the reader
 
-Homebrew builds `lsi` from source and includes two excerpts from *eLife*.
-The full index is distributed separately.
+### Homebrew
 
 ```sh
 brew tap indexscience/lsi-tools https://github.com/IndexScience/lsi-tools.git
 brew install indexscience/lsi-tools/lsi
 ```
 
-[Other installation options](INSTALL.md) · [Standalone demo](examples/sleep/README.md)
+### From GitHub without Homebrew
+
+You'll need [Rust and Cargo](https://rustup.rs/), Git, CMake, and a C/C++ compiler.
+
+```sh
+cargo install --locked --git https://github.com/IndexScience/lsi-tools --tag v0.1.0 lsi-tools
+lsi --version
+```
+
+[Prebuilt binaries](INSTALL.md#prebuilt-binaries) · [Build guide](INSTALL.md#build-from-source) · [Use the full index](INSTALL.md#use-an-existing-bundle)
 
 ## Try it with your AI agent
 
-Paste this into an agent with terminal access on the same machine:
+Homebrew includes the two *eLife* excerpts above. For other installs,
+[unpack the demo](examples/sleep/README.md#try-it) in your agent's working directory.
+The full index is distributed separately.
+
+Paste this into an agent with terminal access:
 
 ```text
 A fruit fly is inactive for 30 seconds. Would that count as sleep
@@ -49,7 +61,10 @@ study of larvae?
 
 Use only the local LSI demo. Start with these commands:
 
-demo="$(brew --prefix indexscience/lsi-tools/lsi)/share/lsi/demo"
+demo=./lsi-sleep-demo
+if [ ! -f "$demo/release.json" ] && command -v brew >/dev/null; then
+  demo="$(brew --prefix indexscience/lsi-tools/lsi)/share/lsi/demo"
+fi
 lsi --root "$demo" -f json search sleep
 
 Replace ID1 and ID2 with the two passage IDs from data.results[].id:
@@ -60,6 +75,6 @@ For each study, give the DOI, quote the exact sentence defining
 sleep, and explain whether 30 seconds meets that definition.
 ```
 
-[Check the answer](examples/sleep/README.md#give-this-question-to-an-agent) · [Use the full index](INSTALL.md#use-an-existing-bundle) · [CLI reference](READER.md)
+[Check the answer](examples/sleep/README.md#give-this-question-to-an-agent) · [CLI reference](READER.md)
 
 No public software license has been granted. See [third-party notices](THIRD_PARTY.md).
