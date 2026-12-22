@@ -40,7 +40,7 @@ brew install indexscience/lsi-tools/lsi
 You'll need [Rust and Cargo](https://rustup.rs/), Git, CMake, and a C/C++ compiler.
 
 ```sh
-cargo install --locked --git https://github.com/IndexScience/lsi-tools --tag v0.1.0 lsi-tools
+cargo install --locked --git https://github.com/IndexScience/lsi-tools lsi-tools
 lsi --version
 ```
 

@@ -7,6 +7,9 @@ is separate from the reader.
 
 ## Prebuilt binaries
 
+Use the [source install](README.md#install-the-reader) for the 0.1.1 figure and
+table ID fix. The 0.1.0 binaries below reject valid node IDs beginning with `n-c`.
+
 Download one archive and `SHA256SUMS` from the [releases page](https://github.com/IndexScience/lsi-tools/releases)
 or use the commands below in an empty directory. No GitHub account is required.
 The macOS archive works on Apple silicon and Intel. The Linux archive is for
@@ -126,7 +129,7 @@ a C/C++ toolchain and CMake, install the tagged release directly from GitHub.
 No Homebrew or manual clone is needed.
 
 ```sh
-cargo install --locked --git https://github.com/IndexScience/lsi-tools --tag v0.1.0 lsi-tools
+cargo install --locked --git https://github.com/IndexScience/lsi-tools lsi-tools
 lsi --version
 ```
 

@@ -12,7 +12,8 @@ use tantivy::{
 
 const DOC: &str = "corpus-0589831746ea-d0";
 const OTHER: &str = "corpus-0589831746ea-d1";
-const NODE: &str = "n-1234567890abcdef";
+// A legal hex node starting with 'c' contains the passage delimiter "-c".
+const NODE: &str = "n-c234567890abcdef";
 const TEXTS: [&str; 2] = [
     "Étoile. See α. Fig A. Mango orange.",
     "Plum and orange. See β.",

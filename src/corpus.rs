@@ -32,9 +32,7 @@ pub fn parse_id(id: &str) -> Result<(usize, Object<'_>)> {
     let tail = id
         .strip_prefix(PREFIX)
         .context("use an exact ID returned by this release")?;
-    if let Some((d, k)) = tail.split_once("-c") {
-        return Ok((number(d)?, Object::Chunk(number(k)?)));
-    }
+    // Parse fragments first: a node key such as n-c123 also contains "-c".
     if let Some((d, object)) = tail.split_once('#') {
         let (tag, key) = object.split_once('/').context("bad object ID")?;
         let hex = key.strip_prefix("n-").context("bad node ID")?;
@@ -53,6 +51,9 @@ pub fn parse_id(id: &str) -> Result<(usize, Object<'_>)> {
                 _ => bail!("unknown object"),
             },
         ));
+    }
+    if let Some((d, k)) = tail.split_once("-c") {
+        return Ok((number(d)?, Object::Chunk(number(k)?)));
     }
     Ok((number(tail)?, Object::Paper))
 }
