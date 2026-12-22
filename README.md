@@ -5,29 +5,36 @@ references and retrieve figures and tables. The reader is one native executable.
 It doesn't need Python, an API key, embeddings, a server or a network connection
 to use a local bundle.
 
-**This private repository contains the reader, not the papers.** Get a modular
-LSI release directory or an approved mirror and its `release.json` SHA-256
-from the data provider. No public license has been granted for this project.
-Do not redistribute the software or data without permission.
+**This repository contains the reader, not the papers.** To search LSI, ask
+the data provider for a modular bundle or approved mirror and the SHA-256
+of its `release.json`. If you already have a bundle, [open it in place](#use-an-existing-bundle).
+To test the reader without any papers, [run the synthetic tests](#build-from-source).
+
+The reader is publicly visible. No public license has been granted for this
+project. Access to manuscripts and image packs is separate.
 
 ## Install the reader
 
-Use the [private releases](https://github.com/IndexScience/lsi-tools/releases).
+Download one archive and `SHA256SUMS` from the [releases page](https://github.com/IndexScience/lsi-tools/releases)
+or use the commands below in an empty directory. No GitHub account is required.
 The macOS archive works on Apple silicon and Intel. The Linux archive is for
-x86-64 with glibc 2.34 or newer and libgcc. In an empty directory, using an
-authenticated GitHub CLI:
+x86-64 with glibc 2.34 or newer and libgcc.
 
 ```sh
 # macOS
 asset=lsi-v0.1.0-macos-universal.tar.gz
-gh release download v0.1.0 -R IndexScience/lsi-tools -p "$asset" -p SHA256SUMS
+base=https://github.com/IndexScience/lsi-tools/releases/download/v0.1.0
+curl -fLO "$base/$asset"
+curl -fLO "$base/SHA256SUMS"
 grep -F "$asset" SHA256SUMS | shasum -a 256 -c -
 ```
 
 ```sh
 # Linux x86-64
 asset=lsi-v0.1.0-linux-x86_64.tar.gz
-gh release download v0.1.0 -R IndexScience/lsi-tools -p "$asset" -p SHA256SUMS
+base=https://github.com/IndexScience/lsi-tools/releases/download/v0.1.0
+curl -fLO "$base/$asset"
+curl -fLO "$base/SHA256SUMS"
 grep -F "$asset" SHA256SUMS | sha256sum -c -
 ```
 
@@ -120,14 +127,18 @@ all installed core and image files, which can take a long time.
 
 ## Build from source
 
-With Git access, Rust/Cargo (tested with 1.93 and 1.96), a C/C++ toolchain and
-CMake, install directly or build from a checkout:
+With Git, Rust/Cargo (tested with 1.93 and 1.96), a C/C++ toolchain and CMake,
+install directly:
 
 ```sh
 cargo install --locked --git https://github.com/IndexScience/lsi-tools --tag v0.1.0 lsi-tools
 ```
 
+Or clone the source to run the tests first:
+
 ```sh
+git clone https://github.com/IndexScience/lsi-tools.git
+cd lsi-tools
 cargo test --locked --release
 cargo install --locked --path .
 ```
