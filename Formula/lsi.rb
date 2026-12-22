@@ -1,8 +1,9 @@
 class Lsi < Formula
   desc "Search and read a local Life Science Index"
   homepage "https://github.com/IndexScience/lsi-tools"
-  url "https://github.com/IndexScience/lsi-tools/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "9185436d41321ba2c9d4bd8fc490149d73f0ddde6ef0b143a5d3ce1ec049b5a8"
+  url "https://github.com/IndexScience/lsi-tools/archive/c14cfbc2160e915ade263d1fa271ddf23cef0d83.tar.gz"
+  version "0.1.1"
+  sha256 "c2acb53e1bdb65efa8d7cb16a7011f39d1da25627ff56b2a53e7225560d065e2"
 
   depends_on "cmake" => :build
   depends_on "rust" => :build
