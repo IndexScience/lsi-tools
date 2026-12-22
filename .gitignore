@@ -1,0 +1,10 @@
+/target/
+.DS_Store
+*.sqlite*
+*.jsonl
+*.lsipack
+*.zst
+*.tar.gz
+.env*
+/vendor/
+/dist/

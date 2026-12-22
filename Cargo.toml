@@ -1,0 +1,30 @@
+[package]
+name = "lsi-tools"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.91"
+publish = false
+description = "Offline reader for the Life Science Index"
+repository = "https://github.com/IndexScience/lsi-tools"
+include = ["src/**", "tests/**", "README.md", "Cargo.toml", "Cargo.lock"]
+
+[[bin]]
+name = "lsi"
+path = "src/main.rs"
+
+[dependencies]
+anyhow = "1"
+clap = { version = "4.6", features = ["derive", "env"] }
+flate2 = "1"
+regex = "1"
+rusqlite = { version = "0.37", features = ["bundled"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha2 = "0.10"
+tantivy = { version = "=0.25.0", default-features = false, features = ["mmap", "lz4-compression"] }
+tempfile = "3"
+ureq = { version = "3", default-features = false, features = ["rustls"] }
+zstd = "0.13"
+
+[profile.release]
+strip = "debuginfo"
