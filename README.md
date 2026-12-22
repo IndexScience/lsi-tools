@@ -5,7 +5,12 @@ references and retrieve figures and tables. The reader is one native executable.
 It doesn't need Python, an API key, embeddings, a server or a network connection
 to use a local bundle.
 
-**This repository contains the reader, not the papers.** To search LSI, ask
+**Try it without the corpus:** [Would 30 seconds of inactivity count as sleep?](examples/sleep/README.md)
+Search two short, attributed eLife excerpts and check the answer against each
+author's words. The [standalone demo](https://github.com/IndexScience/lsi-tools/releases/download/v0.1.0/lsi-sleep-demo-v1.tar.gz)
+is 6.3 KiB. It is separate from the full collection.
+
+**To search the full index**, ask
 the data provider for a modular bundle or approved mirror and the SHA-256
 of its `release.json`. If you already have a bundle, [open it in place](#use-an-existing-bundle).
 To test the reader without any papers, [run the synthetic tests](#build-from-source).
@@ -14,6 +19,24 @@ The reader is publicly visible. No public license has been granted for this
 project. Access to manuscripts and image packs is separate.
 
 ## Install the reader
+
+### Homebrew (source build)
+
+With current developer tools, tap this repository and install the reader
+and the example together. The first build may take a few minutes and requires
+Rust and CMake. The reader does not need them at runtime.
+
+```sh
+brew tap indexscience/lsi-tools https://github.com/IndexScience/lsi-tools.git
+brew install indexscience/lsi-tools/lsi
+demo="$(brew --prefix indexscience/lsi-tools/lsi)/share/lsi/demo"
+lsi --root "$demo" search sleep
+```
+
+See the [two-paper walkthrough](examples/sleep/README.md) for the agent prompt,
+the follow-up fetch and the sources.
+
+### Prebuilt binaries
 
 Download one archive and `SHA256SUMS` from the [releases page](https://github.com/IndexScience/lsi-tools/releases)
 or use the commands below in an empty directory. No GitHub account is required.
@@ -49,8 +72,8 @@ install -m 755 ./lsi "$HOME/.local/bin/lsi"
 export PATH="$HOME/.local/bin:$PATH"
 ```
 
-The Mac binary is ad-hoc signed, not Developer ID signed or notarized. If your
-lab requires a locally built executable, see [Build from source](#build-from-source).
+The Mac binary is ad-hoc signed, not Developer ID signed or notarized. If
+macOS blocks it, use the source formula above or [build from source](#build-from-source).
 
 ## Use an existing bundle
 
@@ -143,7 +166,7 @@ cargo test --locked --release
 cargo install --locked --path .
 ```
 
-The integration tests create two artificial documents, an index and mock
-image payloads in temporary directories. They don't use an LSI release.
+The tests use two artificial documents with mock image payloads and a
+separate two-excerpt demo. They don't use the private corpus.
 The command interface, receipt fields and module layout are documented in
 [READER.md](READER.md). See [THIRD_PARTY.md](THIRD_PARTY.md) for dependencies.

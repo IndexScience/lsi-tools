@@ -1,0 +1,50 @@
+[
+  {
+    "title": "Postprandial sleep mechanics in Drosophila",
+    "doi": "10.7554/eLife.19334",
+    "authors": [
+      "Murphy, Keith R",
+      "Deshpande, Sonali A",
+      "Yurgel, Maria E",
+      "Quinn, James P",
+      "Weissbach, Jennifer L",
+      "Keene, Alex C",
+      "Dawson-Scully, Ken",
+      "Huber, Robert",
+      "Tomchik, Seth M",
+      "Ja, William W"
+    ],
+    "publication_date": "2016-11-22",
+    "version": "elife-19334-v1.xml",
+    "source": "https://raw.githubusercontent.com/elifesciences/elife-article-xml/1ab91f97a6f9f83316ababf37ceba9c9945849ba/articles/elife-19334-v1.xml",
+    "xml_sha256": "3790027686fb39424ed7af3d91968e07bc283f790d82e20f54d3d8cfce45522a",
+    "rights": "© 2016, Murphy et al",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "section": "Results",
+    "section_id": "s2",
+    "paragraph": 1,
+    "excerpt": "Using this standard, we extracted sleep parameters by defining sleep as periods of inactivity\u00a0>5 min."
+  },
+  {
+    "title": "A sleep state in Drosophila larvae required for neural stem cell proliferation",
+    "doi": "10.7554/eLife.33220",
+    "authors": [
+      "Szuperak, Milan",
+      "Churgin, Matthew A",
+      "Borja, Austin J",
+      "Raizen, David M",
+      "Fang-Yen, Christopher",
+      "Kayser, Matthew S"
+    ],
+    "publication_date": "2018-02-09",
+    "version": "elife-33220-v2.xml",
+    "source": "https://raw.githubusercontent.com/elifesciences/elife-article-xml/1ab91f97a6f9f83316ababf37ceba9c9945849ba/articles/elife-33220-v2.xml",
+    "xml_sha256": "ae846eb3a0b800c52d678685e075e9748c4ddc5d9f3586b3bf93d4f4725a2d33",
+    "rights": "© 2018, Szuperak et al",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "section": "Discussion",
+    "section_id": "s3",
+    "paragraph": 2,
+    "excerpt": "We identify 6 s as the minimum period of behavioral quiescence considered sleep."
+  }
+]
